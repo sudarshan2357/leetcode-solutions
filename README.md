@@ -1,0 +1,52 @@
+# LeetCode Solutions (Java)
+
+My solutions to LeetCode problems, written in Java. Each solution has a short note on the approach and its time and space complexity, so the reasoning is easy to follow.
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-450%2B_solved-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/Sudarshan8825/)
+
+## How this repo is organised
+
+```
+solutions/
+  arrays/
+    0001-two-sum.java
+  strings/
+  linked-list/
+  trees/
+  graphs/
+  dynamic-programming/
+  ...
+```
+
+One file per problem, named `<number>-<problem-name>.java`, grouped by topic.
+
+## Template for each solution
+
+```java
+/*
+ * Problem : 1. Two Sum
+ * Link    : https://leetcode.com/problems/two-sum/
+ * Level   : Easy
+ * Topics  : Array, Hash Table
+ *
+ * Approach: One pass with a HashMap of value -> index. For each number,
+ *           check whether (target - number) was already seen.
+ * Time    : O(n)
+ * Space   : O(n)
+ */
+class Solution {
+    public int[] twoSum(int[] nums, int target) {
+        // solution here
+    }
+}
+```
+
+## Progress
+
+| # | Problem | Topic | Level | Approach |
+|---|---------|-------|-------|----------|
+| | _solutions are added here as I commit them_ | | | |
+
+## About
+
+I'm a Java backend developer. More of my work is on my [GitHub profile](https://github.com/sudarshan2357) and [LinkedIn](https://www.linkedin.com/in/sudarshan253/).

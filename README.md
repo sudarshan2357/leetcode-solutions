@@ -65,4 +65,16 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0020-valid-parentheses/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0020-valid-parentheses/) | Easy |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->

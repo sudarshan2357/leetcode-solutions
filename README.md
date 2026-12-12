@@ -58,6 +58,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0035-search-insert-position/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [3501-maximize-active-section-with-trade-ii](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -71,6 +72,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0020-valid-parentheses/) | Easy |
+| [3501-maximize-active-section-with-trade-ii](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Stack
@@ -98,6 +100,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0035-search-insert-position/) | Easy |
+| [3501-maximize-active-section-with-trade-ii](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -106,4 +109,8 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3501-maximize-active-section-with-trade-ii](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 <!---LeetCode Topics End-->

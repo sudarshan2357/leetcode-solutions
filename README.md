@@ -72,6 +72,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0020-valid-parentheses/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |

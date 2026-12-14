@@ -58,6 +58,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0035-search-insert-position/) | Easy |
 | [1254-number-of-closed-islands](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1254-number-of-closed-islands/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -131,4 +132,9 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1254-number-of-closed-islands](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1254-number-of-closed-islands/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 <!---LeetCode Topics End-->

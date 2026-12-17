@@ -65,6 +65,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | [3501-maximize-active-section-with-trade-ii](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -154,4 +155,8 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 <!---LeetCode Topics End-->

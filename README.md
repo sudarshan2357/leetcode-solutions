@@ -85,6 +85,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | [0020-valid-parentheses](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0020-valid-parentheses/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
@@ -155,6 +156,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |

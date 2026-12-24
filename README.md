@@ -65,6 +65,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | [2104-sum-of-subarray-ranges](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2942-find-words-containing-character](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2942-find-words-containing-character/) | Easy |
+| [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
@@ -142,6 +143,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Segment Tree
@@ -162,6 +164,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1254-number-of-closed-islands](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1254-number-of-closed-islands/) | Medium |
+| [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |

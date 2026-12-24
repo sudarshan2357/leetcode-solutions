@@ -111,6 +111,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
@@ -215,4 +216,8 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->

@@ -154,12 +154,14 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0100-same-tree](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0100-same-tree/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0100-same-tree](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0100-same-tree/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -227,4 +229,12 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0100-same-tree](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0100-same-tree/) | Easy |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0100-same-tree](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0100-same-tree/) | Easy |
 <!---LeetCode Topics End-->

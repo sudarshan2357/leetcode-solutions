@@ -88,6 +88,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | [2295-replace-elements-in-an-array](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -102,6 +103,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | [3501-maximize-active-section-with-trade-ii](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3894-traffic-signal-color](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -122,6 +124,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3894-traffic-signal-color](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |

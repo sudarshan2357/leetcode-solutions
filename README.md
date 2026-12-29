@@ -70,6 +70,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -193,6 +194,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
@@ -225,6 +227,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -257,4 +260,16 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->

@@ -75,6 +75,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -210,6 +211,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Li Chao Tree
 | Problem Name | Difficulty |
 | ------- | ------- |

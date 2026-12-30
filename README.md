@@ -62,6 +62,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -80,6 +81,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -98,6 +100,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 | [0020-valid-parentheses](https://github.com/sudarshan2357/leetcode-solutions/tree/main/0020-valid-parentheses/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sudarshan2357/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
@@ -235,6 +238,7 @@ I'm a Java backend developer. More of my work is on my [GitHub profile](https://
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sudarshan2357/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sudarshan2357/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
